@@ -1,0 +1,164 @@
+<!doctype html>
+<html lang="en">
+
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>HTML+CSS Runner</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+  <div class="app">
+    <header>
+      <div class="brand">
+        <span style="width:10px;height:10px;border-radius:50%;background:var(--accent);display:inline-block"></span>
+        HTML & CSS Runner
+      </div>
+      <div class="controls">
+        <button id="runBtn" class="primary">Run ▶ (Ctrl/⌘+Enter)</button>
+        <label><input type="checkbox" id="autoRun" checked> Auto-run</label>
+        <button id="downloadBtn">Download .html</button>
+        <button id="shareBtn">Share</button>
+        <button id="resetBtn">Reset</button>
+      </div>
+    </header>
+
+    <div class="main">
+      <section class="panel">
+        <header>HTML <span class="pill" style="margin-left:8px">index.html</span></header>
+        <textarea id="html" spellcheck="false"><div class="card">
+  <h1>Hello — HTML + CSS only</h1>
+  <p>This is a simple preview.</p>
+  <button>Submit</button>
+</div></textarea>
+        <div class="footer">You can include inline CSS &amp; HTML.</div>
+      </section>
+
+      <section class="panel">
+        <header>CSS <span class="pill" style="margin-left:8px">styles.css</span></header>
+        <textarea id="css" spellcheck="false">:root{--brand:#2563eb}
+body{font-family:system-ui;padding:20px}
+.card{padding:18px;border-radius:12px;border:2px dashed #ddd}
+button{background:var(--brand);color:white;border:0;padding:8px 12px;border-radius:8px}
+</textarea>
+        <div class="footer">CSS pane — it will be injected into a &lt;style&gt; tag in the preview.</div>
+      </section>
+
+      <div class="preview" style="grid-column:1 / -1">
+        <iframe id="frame" title="Preview" sandbox="allow-forms allow-same-origin"
+          referrerpolicy="no-referrer"></iframe>
+      </div>
+    </div>
+  </div>
+  
+  <div class="container">
+    <h1>Online Compiler</h1>
+    <p>
+      Welcome to our online compiler, the perfect platform to run and test your code efficiently. 
+      Our tool makes coding easy for developers of any skill level, whether you're a beginner or experienced.
+    </p>
+
+    <p>Our compiler will allow you to</p>
+    <ul>
+      <li>Run your code fast</li>
+      <li>Get detailed output and error description after each run</li>
+      <li>You can also check the time and memory usage of your code</li>
+      <li>Write your code faster using the auto-complete feature</li>
+      <li>Use and import libraries</li>
+      <li>Customize the editor with your favorite theme</li>
+      <li>Read / Write and edit files like csv, text etc</li>
+    </ul>
+
+    <h2>What is an online compiler?</h2>
+    <p>
+      Online compilers are online code editors that let you run and test your code in a web browser easily. 
+      Use our code editor above to write your code, and compile it.
+    </p>
+
+    <h2>Check out our other online compilers</h2>
+    <ul>
+      <li><a href="#">Online Python compiler</a></li>
+      <li><a href="#">Online C++ compiler</a></li>
+      <li><a href="#">Online C compiler</a></li>
+      <li><a href="#">Online Java compiler</a></li>
+      <li><a href="#">Online JavaScript compiler</a></li>
+      <li><a href="#">Online SQL compiler</a></li>
+      <li><a href="#">Online HTML / CSS compiler</a></li>
+      <li><a href="#">Online C# compiler</a></li>
+      <li><a href="#">Online Go compiler</a></li>
+      <li><a href="#">Online PHP compiler</a></li>
+      <li><a href="#">Online Kotlin compiler</a></li>
+      <li><a href="#">Online Rust compiler</a></li>
+      <li><a href="#">Online R compiler</a></li>
+      <li><a href="#">Online React compiler</a></li>
+    </ul>
+  </div>
+
+  
+  <footer class="footer1">
+    <div class="footer-container">
+      <div>
+        <h3>CODECOMPILER</h3>
+        <p>Workden, MNR PRIDE, 14, HAL Old Airport Rd,<br>
+          Domlur I Stage, 1st Stage, DOMLUR, Bengaluru,<br>
+          Karnataka 560071</p>
+        <p>help@codechef.com</p>
+        <p>+91 9591147880</p>
+        <div class="social">
+          <a href="#">📘</a>
+          <a href="#">📷</a>
+          <a href="#">▶️</a>
+          <a href="#">✉️</a>
+        </div>
+      </div>
+
+      <div>
+        <h3>ROADMAPS</h3>
+        <ul>
+          <li><a href="#">Learn Python</a></li>
+          <li><a href="#">Learn Java</a></li>
+          <li><a href="#">Learn C</a></li>
+          <li><a href="#">Learn C++</a></li>
+          <li><a href="#">Data Structures and Algorithms</a></li>
+          <li><a href="#">Competitive Programming</a></li>
+        </ul>
+      </div>
+
+      <div>
+        <h3>CAREER PATHS</h3>
+        <ul>
+          <li><a href="#">React JS Developer</a></li>
+          <li><a href="#">Full stack development</a></li>
+          <li><a href="#">SQL for Data Analysis</a></li>
+          <li><a href="#">Frontend Developer</a></li>
+          <li><a href="#">Java Backend Developer</a></li>
+          <li><a href="#">Python Backend Developer</a></li>
+        </ul>
+      </div>
+
+      <div>
+        <h3>COMPILERS</h3>
+        <ul>
+          <li><a href="#">HTML online compiler</a></li>
+          <li><a href="#">C++ online compiler</a></li>
+          <li><a href="#">C online compiler</a></li>
+          <li><a href="#">Java online compiler</a></li>
+          <li><a href="#">Python online compiler</a></li>
+          <li><a href="#">SQL online compiler</a></li>
+          <li><a href="#">JavaScript online compiler</a></li>
+        </ul>
+      </div>
+    </div>
+
+    <div class="footer-bottom">
+      © 2025 CodeCompiler Inc. All rights reserved.
+    </div>
+  </footer>
+
+  <script src="script.js">
+   
+  </script>
+</body>
+
+</html>

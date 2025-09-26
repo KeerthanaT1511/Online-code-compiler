@@ -1,0 +1,251 @@
+:root {
+    --bg: #0f172a;
+    --panel: #111827;
+    --text: #e5e7eb;
+    --border: #1f2937;
+    --accent: #38bdf8;
+  }
+
+  * {
+    box-sizing: border-box
+  }
+
+  html,
+  body {
+    height: 100%;
+    margin: 0;
+    font-family: system-ui, Segoe UI, Roboto, Arial;
+    background: var(--bg);
+    color: var(--text)
+  }
+
+  .app {
+    display: flex;
+    flex-direction: column;
+    height: 100%
+  }
+
+  header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 10px 14px;
+    border-bottom: 1px solid var(--border)
+  }
+
+  .brand {
+    font-weight: 700;
+    display: flex;
+    gap: 10px;
+    align-items: center
+  }
+
+  .controls {
+    display: flex;
+    gap: 8px;
+    align-items: center
+  }
+
+  button,
+  .btn {
+    padding: 8px 10px;
+    border-radius: 8px;
+    background: var(--panel);
+    border: 1px solid var(--border);
+    color: var(--text);
+    cursor: pointer
+  }
+
+  .primary {
+    background: var(--accent);
+    color: #001018;
+    font-weight: 700;
+    border-color: transparent
+  }
+
+  .main {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 12px;
+    padding: 12px;
+    flex: 1;
+    min-height: 0
+  }
+
+  .panel {
+    background: var(--panel);
+    border: 1px solid var(--border);
+    border-radius: 12px;
+    display: flex;
+    flex-direction: column;
+    overflow: hidden
+  }
+
+  .panel header {
+    padding: 8px 12px;
+    font-weight: 700;
+    border-bottom: 1px solid var(--border);
+    background: linear-gradient(180deg, rgba(255, 255, 255, .01), transparent)
+  }
+
+  textarea {
+    flex: 1;
+    width: 100%;
+    padding: 12px;
+    border: 0;
+    resize: none;
+    background: #071126;
+    color: var(--text);
+    font-family: ui-monospace, Menlo, Monaco, Consolas, 'Courier New', monospace;
+    font-size: 13px
+  }
+
+  .preview {
+    display: grid;
+    grid-template-rows: 1fr;
+    gap: 10px
+  }
+
+  iframe {
+    width: 100%;
+    height: 100%;
+    border: 0;
+    border-radius: 10px;
+    background: white
+  }
+
+  .footer {
+    padding: 8px 10px;
+    font-size: 13px;
+    opacity: .9
+  }
+
+  @media(max-width:980px) {
+    .main {
+      grid-template-columns: 1fr;
+      grid-auto-rows: minmax(0, 1fr)
+    }
+  }
+
+  .pill {
+    background: #0b1220;
+    padding: 4px 8px;
+    border-radius: 999px;
+    border: 1px solid var(--border);
+    font-size: 12px
+  }
+  * {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+  }
+
+  body {
+    font-family: Arial, sans-serif;
+    color: #ddd;
+    line-height: 1.6;
+  }
+
+  .container {
+    max-width: 1100px;
+    margin: auto;
+    padding: 30px 20px;
+  }
+
+  h1 {
+    font-size: 28px;
+    margin-bottom: 15px;
+    color: #fff;
+  }
+
+  h2 {
+    font-size: 22px;
+    margin: 25px 0 15px;
+    color: #fff;
+  }
+
+  p {
+    margin-bottom: 15px;
+    font-size: 15px;
+    color: #bbb;
+  }
+
+  ul {
+    margin-left: 20px;
+    margin-bottom: 20px;
+  }
+
+  ul li {
+    margin-bottom: 8px;
+  }
+
+  a {
+    color: #00bfff;
+    text-decoration: none;
+  }
+
+  a:hover {
+    text-decoration: underline;
+  }
+
+  
+  .footer1 {
+    background-color: #0a2342;
+    color: #fff;
+    padding: 40px 20px;
+    margin-top: 50px;
+  }
+
+  .footer-container {
+    display: grid;
+    grid-template-columns: 1.5fr 1fr 1fr 1fr;
+    gap: 30px;
+    max-width: 1100px;
+    margin: auto;
+  }
+
+  .footer1 h3 {
+    margin-bottom: 15px;
+    font-size: 18px;
+    color: #fff;
+  }
+
+  .footer1 ul {
+    list-style: none;
+  }
+
+  .footer1 ul li {
+    margin-bottom: 10px;
+  }
+
+  .footer1 ul li a {
+    color: #ccc;
+    font-size: 14px;
+  }
+
+  .footer1 ul li a:hover {
+    color: #fff;
+  }
+
+  .footer1 .social {
+    margin-top: 15px;
+  }
+
+  .footer1 .social a {
+    margin-right: 10px;
+    color: #ccc;
+    font-size: 20px;
+  }
+
+  .footer1 .social a:hover {
+    color: #00bfff;
+  }
+
+  .footer-bottom {
+    text-align: center;
+    padding: 15px;
+    margin-top: 20px;
+    border-top: 1px solid #444;
+    font-size: 13px;
+    color: #aaa;
+  }
